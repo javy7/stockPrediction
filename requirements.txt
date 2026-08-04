@@ -1,0 +1,7 @@
+# TensorFlow is installed and supported by this project's Python 3.12 environment.
+tensorflow==2.21.0
+pandas==3.0.5
+numpy==2.5.1
+scikit-learn==1.9.0
+matplotlib
+seaborn

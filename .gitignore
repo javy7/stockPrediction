@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv312/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Environment
+.env
+
+# Data
+data/
+
+# Models (optional)
+*.pkl
+*.h5
+*.pt
+
+# Generated hyperparameter-tuning outputs
+src/tuner_results/
